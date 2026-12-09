@@ -1,20 +1,20 @@
 {
-  "name": "usearch",
-  "package": "usearch",
-  "version": "1.0.0",
-  "title": "مكتبة usearch — مكتبة usearch للغة APL للغة APL",
-  "description": "مكتبة usearch للغة APL. كلمات عربية للغة APL تلف حزمة usearch.",
-  "entry": "usearch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "usearch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "usearch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-usearch"
+ "name": "usearch",
+ "package": "usearch",
+ "version": "1.0.0",
+ "title": "مكتبة usearch للغة APL",
+ "description": "مكتبة usearch للغة APL. كلمات عربية للغة APL تلف حزمة usearch.",
+ "entry": "usearch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "usearch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "usearch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-usearch"
 }
