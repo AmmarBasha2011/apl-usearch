@@ -3,7 +3,7 @@
  "package": "usearch",
  "version": "1.0.0",
  "title": "مكتبة usearch للغة APL",
- "description": "مكتبة usearch للغة APL. كلمات عربية للغة APL تلف حزمة usearch.",
+ "description": "بحث متجهي سريع في ملف واحد بأسماء عربية: الفهارس والمسافات.",
  "entry": "usearch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
